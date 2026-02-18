@@ -1,0 +1,21 @@
+default_provider: openai
+
+providers:
+  openai:
+    api_key: ${OPENAI_API_KEY}
+    model: gpt-4o
+    # base_url: https://api.openai.com/v1
+
+  openai-compatible:
+    # Works with any OpenAI-compatible API (Ollama, vLLM, LM Studio, etc.)
+    api_key: ""
+    base_url: "<url>"
+    model: <model>
+
+manager:
+  model: gpt-4o
+
+skills_dirs:
+  - ~/.gogent/skills
+
+mcp_config: ~/.gogent/mcp.json
